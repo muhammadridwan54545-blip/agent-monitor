@@ -90,7 +90,7 @@
       "status": "offline",
       "detail": "Gagal 06:00 hari ini — WA Web logout (14x berturut-turut)",
       "last_seen": null,
-      "checked_at": "2026-12-02T11:58:47+00:00"
+      "checked_at": "2026-12-02T12:08:47+00:00"
     },
     {
       "id": "cron_dutayapping",
@@ -99,7 +99,7 @@
       "status": "online",
       "detail": "Terkirim 05:30 hari ini",
       "last_seen": "2026-12-01T22:30:00+00:00",
-      "checked_at": "2026-12-02T11:58:47+00:00"
+      "checked_at": "2026-12-02T12:08:47+00:00"
     }
   ]
 }

@@ -1,87 +1,105 @@
 {
-  "updated_at": "2026-12-02T03:58:14+00:00",
-  "credits_simular": 3373,
-  "agents": [
-    {
-      "id": "hermes",
-      "name": "Hermes · senyaa 1.0",
-      "group": "InstaBox",
-      "status": "online",
-      "detail": "Gateway running",
-      "last_seen": "2026-12-02T03:58:14+00:00",
-      "checked_at": "2026-12-02T03:58:14+00:00"
-    },
-    {
-      "id": "opencode_pc",
-      "name": "OpenCode · PC",
-      "group": "PC",
-      "status": "offline",
-      "detail": "Ikut mati karena PC off",
-      "last_seen": "2026-12-01T17:23:00+00:00",
-      "checked_at": "2026-12-02T03:58:14+00:00"
-    },
-    {
-      "id": "hermes_desktop_pc",
-      "name": "Hermes Desktop · PC",
-      "group": "PC",
-      "status": "offline",
-      "detail": "Ikut mati karena PC off",
-      "last_seen": "2026-12-01T17:23:00+00:00",
-      "checked_at": "2026-12-02T03:58:14+00:00"
-    },
-    {
-      "id": "pc",
-      "name": "PC · desktop-ucp2rj0",
-      "group": "PC",
-      "status": "offline",
-      "detail": "PC mati / tidak terjangkau (SSH gagal)",
-      "last_seen": "2026-12-01T17:23:00+00:00",
-      "checked_at": "2026-12-02T03:58:14+00:00"
-    },
-    {
-      "id": "box_main",
-      "name": "Simular Box · main",
-      "group": "Simular",
-      "status": "online",
-      "detail": "Box running",
-      "last_seen": "2026-12-02T03:58:14+00:00",
-      "checked_at": "2026-12-02T03:58:14+00:00"
-    },
-    {
-      "id": "opencode_box2",
-      "name": "OpenCode · Simular Box 2",
-      "group": "Simular",
-      "status": "unknown",
-      "detail": "Box 2 belum terdaftar di monitor — ID belum diketahui",
-      "last_seen": null,
-      "checked_at": "2026-12-02T03:58:14+00:00"
-    },
-    {
-      "id": "box_3",
-      "name": "Simular Box · (baru)",
-      "group": "Simular",
-      "status": "unknown",
-      "detail": "Box 3 belum terdaftar di monitor — ID belum diketahui",
-      "last_seen": null,
-      "checked_at": "2026-12-02T03:58:14+00:00"
-    },
-    {
-      "id": "thx01",
-      "name": "THX-01 · Scam Detector",
-      "group": "Hermes",
-      "status": "online",
-      "detail": "Server 127.0.0.1:8095 aktif",
-      "last_seen": "2026-12-02T03:58:14+00:00",
-      "checked_at": "2026-12-02T03:58:14+00:00"
-    },
-    {
-      "id": "spiderfoot",
-      "name": "SpiderFoot · OSINT",
-      "group": "Hermes",
-      "status": "online",
-      "detail": "Server 127.0.0.1:5001 aktif",
-      "last_seen": "2026-12-02T03:58:14+00:00",
-      "checked_at": "2026-12-02T03:58:14+00:00"
-    }
-  ]
+    "updated_at": "2026-12-02T03:58:14+00:00",
+    "credits_simular": 3373,
+    "agents": [
+        {
+            "id": "hermes",
+            "name": "Hermes · senyaa 1.0",
+            "group": "InstaBox",
+            "status": "online",
+            "detail": "Gateway running",
+            "last_seen": "2026-12-02T03:58:14+00:00",
+            "checked_at": "2026-12-02T03:58:14+00:00"
+        },
+        {
+            "id": "opencode_pc",
+            "name": "OpenCode · PC",
+            "group": "PC",
+            "status": "offline",
+            "detail": "Ikut mati karena PC off",
+            "last_seen": "2026-12-01T17:23:00+00:00",
+            "checked_at": "2026-12-02T03:58:14+00:00"
+        },
+        {
+            "id": "hermes_desktop_pc",
+            "name": "Hermes Desktop · PC",
+            "group": "PC",
+            "status": "offline",
+            "detail": "Ikut mati karena PC off",
+            "last_seen": "2026-12-01T17:23:00+00:00",
+            "checked_at": "2026-12-02T03:58:14+00:00"
+        },
+        {
+            "id": "pc",
+            "name": "PC · desktop-ucp2rj0",
+            "group": "PC",
+            "status": "offline",
+            "detail": "PC mati / tidak terjangkau (SSH gagal)",
+            "last_seen": "2026-12-01T17:23:00+00:00",
+            "checked_at": "2026-12-02T03:58:14+00:00"
+        },
+        {
+            "id": "box_main",
+            "name": "Simular Box · main",
+            "group": "Simular",
+            "status": "online",
+            "detail": "Box running",
+            "last_seen": "2026-12-02T03:58:14+00:00",
+            "checked_at": "2026-12-02T03:58:14+00:00"
+        },
+        {
+            "id": "opencode_box2",
+            "name": "OpenCode · Simular Box 2",
+            "group": "Simular",
+            "status": "unknown",
+            "detail": "Box 2 belum terdaftar di monitor — ID belum diketahui",
+            "last_seen": null,
+            "checked_at": "2026-12-02T03:58:14+00:00"
+        },
+        {
+            "id": "box_3",
+            "name": "Simular Box · (baru)",
+            "group": "Simular",
+            "status": "unknown",
+            "detail": "Box 3 belum terdaftar di monitor — ID belum diketahui",
+            "last_seen": null,
+            "checked_at": "2026-12-02T03:58:14+00:00"
+        },
+        {
+            "id": "thx01",
+            "name": "THX-01 · Scam Detector",
+            "group": "Hermes",
+            "status": "online",
+            "detail": "Server 127.0.0.1:8095 aktif",
+            "last_seen": "2026-12-02T03:58:14+00:00",
+            "checked_at": "2026-12-02T03:58:14+00:00"
+        },
+        {
+            "id": "spiderfoot",
+            "name": "SpiderFoot · OSINT",
+            "group": "Hermes",
+            "status": "online",
+            "detail": "Server 127.0.0.1:5001 aktif",
+            "last_seen": "2026-12-02T03:58:14+00:00",
+            "checked_at": "2026-12-02T03:58:14+00:00"
+        },
+        {
+            "id": "cron_novia",
+            "name": "Cron Pagi · Novia",
+            "group": "Cron Pagi",
+            "status": "offline",
+            "detail": "Gagal 14x berturut-turut — WA Web logout (terakhir 06:00 hari ini)",
+            "last_seen": null,
+            "checked_at": "2026-12-02T03:58:14+00:00"
+        },
+        {
+            "id": "cron_dutayapping",
+            "name": "Cron Pagi · dutayapping",
+            "group": "Cron Pagi",
+            "status": "online",
+            "detail": "Terkirim 05:30 hari ini",
+            "last_seen": "2026-12-01T22:30:00+00:00",
+            "checked_at": "2026-12-02T03:58:14+00:00"
+        }
+    ]
 }

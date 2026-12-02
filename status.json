@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T18:08:13+00:00",
+  "updated_at": "2026-12-02T18:13:13+00:00",
   "credits_simular": 3217,
   "agents": [
     {
@@ -8,8 +8,8 @@
       "group": "InstaBox",
       "status": "online",
       "detail": "Gateway running",
-      "last_seen": "2026-12-02T18:08:13+00:00",
-      "checked_at": "2026-12-02T18:08:13+00:00"
+      "last_seen": "2026-12-02T18:13:13+00:00",
+      "checked_at": "2026-12-02T18:13:13+00:00"
     },
     {
       "id": "opencode_pc",
@@ -18,7 +18,7 @@
       "status": "offline",
       "detail": "Ikut mati karena PC off",
       "last_seen": "2026-12-02T14:13:15+00:00",
-      "checked_at": "2026-12-02T18:08:13+00:00"
+      "checked_at": "2026-12-02T18:13:13+00:00"
     },
     {
       "id": "hermes_desktop_pc",
@@ -27,7 +27,7 @@
       "status": "offline",
       "detail": "Ikut mati karena PC off",
       "last_seen": "2026-12-02T14:08:13+00:00",
-      "checked_at": "2026-12-02T18:08:13+00:00"
+      "checked_at": "2026-12-02T18:13:13+00:00"
     },
     {
       "id": "pc",
@@ -36,7 +36,7 @@
       "status": "offline",
       "detail": "PC mati / tidak terjangkau (SSH gagal)",
       "last_seen": "2026-12-02T17:48:12+00:00",
-      "checked_at": "2026-12-02T18:08:13+00:00"
+      "checked_at": "2026-12-02T18:13:13+00:00"
     },
     {
       "detail": "Box asleep (hemat kredit)",
@@ -45,7 +45,7 @@
       "last_seen": "2026-12-02T13:33:17+00:00",
       "name": "Simular Box · main",
       "status": "offline",
-      "checked_at": "2026-12-02T18:08:13+00:00"
+      "checked_at": "2026-12-02T18:13:13+00:00"
     },
     {
       "detail": "Belum terhubung — status belum bisa dicek",
@@ -54,7 +54,7 @@
       "last_seen": null,
       "name": "Box 2",
       "status": "unknown",
-      "checked_at": "2026-12-02T18:08:13+00:00"
+      "checked_at": "2026-12-02T18:13:13+00:00"
     },
     {
       "detail": "Belum terhubung — status belum bisa dicek",
@@ -63,7 +63,7 @@
       "last_seen": null,
       "name": "Box 3",
       "status": "unknown",
-      "checked_at": "2026-12-02T18:08:13+00:00"
+      "checked_at": "2026-12-02T18:13:13+00:00"
     },
     {
       "id": "thx01",
@@ -71,8 +71,8 @@
       "group": "Hermes",
       "status": "online",
       "detail": "Server 127.0.0.1:8095 aktif",
-      "last_seen": "2026-12-02T18:08:13+00:00",
-      "checked_at": "2026-12-02T18:08:13+00:00"
+      "last_seen": "2026-12-02T18:13:13+00:00",
+      "checked_at": "2026-12-02T18:13:13+00:00"
     },
     {
       "id": "spiderfoot",
@@ -80,8 +80,8 @@
       "group": "Hermes",
       "status": "online",
       "detail": "Server 127.0.0.1:5001 aktif",
-      "last_seen": "2026-12-02T18:08:13+00:00",
-      "checked_at": "2026-12-02T18:08:13+00:00"
+      "last_seen": "2026-12-02T18:13:13+00:00",
+      "checked_at": "2026-12-02T18:13:13+00:00"
     },
     {
       "id": "cron_novia",

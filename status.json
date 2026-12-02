@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T04:03:21+00:00",
+  "updated_at": "2026-12-02T04:04:07+00:00",
   "credits_simular": 3373,
   "agents": [
     {
@@ -8,8 +8,8 @@
       "group": "InstaBox",
       "status": "online",
       "detail": "Gateway running",
-      "last_seen": "2026-12-02T04:03:21+00:00",
-      "checked_at": "2026-12-02T04:03:21+00:00"
+      "last_seen": "2026-12-02T04:04:07+00:00",
+      "checked_at": "2026-12-02T04:04:07+00:00"
     },
     {
       "id": "opencode_pc",
@@ -18,7 +18,7 @@
       "status": "offline",
       "detail": "Ikut mati karena PC off",
       "last_seen": "2026-12-01T17:23:00+00:00",
-      "checked_at": "2026-12-02T04:03:21+00:00"
+      "checked_at": "2026-12-02T04:04:07+00:00"
     },
     {
       "id": "hermes_desktop_pc",
@@ -27,7 +27,7 @@
       "status": "offline",
       "detail": "Ikut mati karena PC off",
       "last_seen": "2026-12-01T17:23:00+00:00",
-      "checked_at": "2026-12-02T04:03:21+00:00"
+      "checked_at": "2026-12-02T04:04:07+00:00"
     },
     {
       "id": "pc",
@@ -36,7 +36,7 @@
       "status": "offline",
       "detail": "PC mati / tidak terjangkau (SSH gagal)",
       "last_seen": "2026-12-01T17:23:00+00:00",
-      "checked_at": "2026-12-02T04:03:21+00:00"
+      "checked_at": "2026-12-02T04:04:07+00:00"
     },
     {
       "id": "box_main",
@@ -44,26 +44,26 @@
       "group": "Simular",
       "status": "online",
       "detail": "Box running",
-      "last_seen": "2026-12-02T04:03:21+00:00",
-      "checked_at": "2026-12-02T04:03:21+00:00"
+      "last_seen": "2026-12-02T04:04:07+00:00",
+      "checked_at": "2026-12-02T04:04:07+00:00"
     },
     {
       "id": "opencode_box2",
-      "name": "OpenCode · Simular Box 2",
+      "name": "Box 2",
       "group": "Simular",
       "status": "unknown",
-      "detail": "Box 2 belum terdaftar di monitor — ID belum diketahui",
+      "detail": "Belum terhubung — status belum bisa dicek",
       "last_seen": null,
-      "checked_at": "2026-12-02T04:03:21+00:00"
+      "checked_at": "2026-12-02T04:04:07+00:00"
     },
     {
       "id": "box_3",
-      "name": "Simular Box · (baru)",
+      "name": "Box 3",
       "group": "Simular",
       "status": "unknown",
-      "detail": "Box 3 belum terdaftar di monitor — ID belum diketahui",
+      "detail": "Belum terhubung — status belum bisa dicek",
       "last_seen": null,
-      "checked_at": "2026-12-02T04:03:21+00:00"
+      "checked_at": "2026-12-02T04:04:07+00:00"
     },
     {
       "id": "thx01",
@@ -71,8 +71,8 @@
       "group": "Hermes",
       "status": "online",
       "detail": "Server 127.0.0.1:8095 aktif",
-      "last_seen": "2026-12-02T04:03:21+00:00",
-      "checked_at": "2026-12-02T04:03:21+00:00"
+      "last_seen": "2026-12-02T04:04:07+00:00",
+      "checked_at": "2026-12-02T04:04:07+00:00"
     },
     {
       "id": "spiderfoot",
@@ -80,8 +80,8 @@
       "group": "Hermes",
       "status": "online",
       "detail": "Server 127.0.0.1:5001 aktif",
-      "last_seen": "2026-12-02T04:03:21+00:00",
-      "checked_at": "2026-12-02T04:03:21+00:00"
+      "last_seen": "2026-12-02T04:04:07+00:00",
+      "checked_at": "2026-12-02T04:04:07+00:00"
     }
   ]
 }

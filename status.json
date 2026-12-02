@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-02T06:18:13+00:00",
+  "updated_at": "2026-12-02T06:23:19+00:00",
   "credits_simular": 3373,
   "agents": [
     {
       "id": "hermes",
       "name": "Hermes · senyaa 1.0",
       "group": "InstaBox",
-      "status": "online",
-      "detail": "Gateway running",
+      "status": "offline",
+      "detail": "Mesin InstaBox suspended (auto-suspend 30 mnt idle)",
       "last_seen": "2026-12-02T06:18:13+00:00",
-      "checked_at": "2026-12-02T06:18:13+00:00"
+      "checked_at": "2026-12-02T06:23:19+00:00"
     },
     {
       "id": "opencode_pc",
@@ -18,7 +18,7 @@
       "status": "offline",
       "detail": "Ikut mati karena PC off",
       "last_seen": "2026-12-01T17:23:00+00:00",
-      "checked_at": "2026-12-02T06:18:13+00:00"
+      "checked_at": "2026-12-02T06:23:19+00:00"
     },
     {
       "id": "hermes_desktop_pc",
@@ -27,7 +27,7 @@
       "status": "offline",
       "detail": "Ikut mati karena PC off",
       "last_seen": "2026-12-01T17:23:00+00:00",
-      "checked_at": "2026-12-02T06:18:13+00:00"
+      "checked_at": "2026-12-02T06:23:19+00:00"
     },
     {
       "id": "pc",
@@ -36,52 +36,52 @@
       "status": "offline",
       "detail": "PC mati / tidak terjangkau (SSH gagal)",
       "last_seen": "2026-12-01T17:23:00+00:00",
-      "checked_at": "2026-12-02T06:18:13+00:00"
+      "checked_at": "2026-12-02T06:23:19+00:00"
     },
     {
-      "id": "box_main",
-      "name": "Simular Box · main",
-      "group": "Simular",
-      "status": "offline",
       "detail": "Box asleep (hemat kredit)",
+      "group": "Simular",
+      "id": "box_main",
       "last_seen": "2026-12-02T04:04:07+00:00",
-      "checked_at": "2026-12-02T06:18:13+00:00"
+      "name": "Simular Box · main",
+      "status": "offline",
+      "checked_at": "2026-12-02T06:23:19+00:00"
     },
     {
+      "detail": "Belum terhubung — status belum bisa dicek",
+      "group": "Simular",
       "id": "opencode_box2",
-      "name": "Box 2",
-      "group": "Simular",
-      "status": "unknown",
-      "detail": "Belum terhubung — status belum bisa dicek",
       "last_seen": null,
-      "checked_at": "2026-12-02T06:18:13+00:00"
+      "name": "Box 2",
+      "status": "unknown",
+      "checked_at": "2026-12-02T06:23:19+00:00"
     },
     {
-      "id": "box_3",
-      "name": "Box 3",
-      "group": "Simular",
-      "status": "unknown",
       "detail": "Belum terhubung — status belum bisa dicek",
+      "group": "Simular",
+      "id": "box_3",
       "last_seen": null,
-      "checked_at": "2026-12-02T06:18:13+00:00"
+      "name": "Box 3",
+      "status": "unknown",
+      "checked_at": "2026-12-02T06:23:19+00:00"
     },
     {
       "id": "thx01",
       "name": "THX-01 · Scam Detector",
       "group": "Hermes",
-      "status": "online",
-      "detail": "Server 127.0.0.1:8095 aktif",
+      "status": "offline",
+      "detail": "Ikut mati karena mesin Hermes suspend",
       "last_seen": "2026-12-02T06:18:13+00:00",
-      "checked_at": "2026-12-02T06:18:13+00:00"
+      "checked_at": "2026-12-02T06:23:19+00:00"
     },
     {
       "id": "spiderfoot",
       "name": "SpiderFoot · OSINT",
       "group": "Hermes",
-      "status": "online",
-      "detail": "Server 127.0.0.1:5001 aktif",
+      "status": "offline",
+      "detail": "Ikut mati karena mesin Hermes suspend",
       "last_seen": "2026-12-02T06:18:13+00:00",
-      "checked_at": "2026-12-02T06:18:13+00:00"
+      "checked_at": "2026-12-02T06:23:19+00:00"
     },
     {
       "id": "cron_novia",

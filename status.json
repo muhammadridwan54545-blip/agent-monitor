@@ -82,6 +82,24 @@
       "detail": "Server 127.0.0.1:5001 aktif",
       "last_seen": "2026-12-02T04:08:13+00:00",
       "checked_at": "2026-12-02T04:08:13+00:00"
+    },
+    {
+      "id": "cron_novia",
+      "name": "Cron Pagi · Novia",
+      "group": "Cron Pagi",
+      "status": "offline",
+      "detail": "Gagal 06:00 hari ini — WA Web logout (ke-14 berturut-turut)",
+      "last_seen": null,
+      "checked_at": "2026-12-02T04:08:13+00:00"
+    },
+    {
+      "id": "cron_dutayapping",
+      "name": "Cron Pagi · dutayapping",
+      "group": "Cron Pagi",
+      "status": "online",
+      "detail": "Terkirim 05:30 hari ini",
+      "last_seen": "2026-12-01T22:30:00+00:00",
+      "checked_at": "2026-12-02T04:08:13+00:00"
     }
   ]
 }

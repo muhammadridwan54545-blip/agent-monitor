@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T08:38:12+00:00",
+  "updated_at": "2026-12-03T08:43:13+00:00",
   "credits_simular": 3110,
   "agents": [
     {
@@ -8,8 +8,8 @@
       "group": "InstaBox",
       "status": "online",
       "detail": "Gateway running",
-      "last_seen": "2026-12-03T08:38:12+00:00",
-      "checked_at": "2026-12-03T08:38:12+00:00"
+      "last_seen": "2026-12-03T08:43:13+00:00",
+      "checked_at": "2026-12-03T08:43:13+00:00"
     },
     {
       "id": "opencode_pc",
@@ -18,7 +18,7 @@
       "status": "offline",
       "detail": "OpenCode tidak jalan di PC",
       "last_seen": "2026-12-02T14:13:15+00:00",
-      "checked_at": "2026-12-03T08:38:12+00:00"
+      "checked_at": "2026-12-03T08:43:13+00:00"
     },
     {
       "id": "hermes_desktop_pc",
@@ -27,7 +27,7 @@
       "status": "offline",
       "detail": "Hermes Desktop tidak jalan di PC",
       "last_seen": "2026-12-03T08:23:15+00:00",
-      "checked_at": "2026-12-03T08:38:12+00:00"
+      "checked_at": "2026-12-03T08:43:13+00:00"
     },
     {
       "id": "pc",
@@ -35,8 +35,8 @@
       "group": "PC",
       "status": "online",
       "detail": "PC nyala (boot 12/03/2026 10:02:43)",
-      "last_seen": "2026-12-03T08:38:12+00:00",
-      "checked_at": "2026-12-03T08:38:12+00:00"
+      "last_seen": "2026-12-03T08:43:13+00:00",
+      "checked_at": "2026-12-03T08:43:13+00:00"
     },
     {
       "id": "box_main",
@@ -45,7 +45,7 @@
       "status": "offline",
       "detail": "Box asleep (hemat kredit)",
       "last_seen": "2026-12-03T04:03:14+00:00",
-      "checked_at": "2026-12-03T08:38:12+00:00"
+      "checked_at": "2026-12-03T08:43:13+00:00"
     },
     {
       "id": "thx01",
@@ -53,8 +53,8 @@
       "group": "Hermes",
       "status": "online",
       "detail": "Server 127.0.0.1:8095 aktif",
-      "last_seen": "2026-12-03T08:38:12+00:00",
-      "checked_at": "2026-12-03T08:38:12+00:00"
+      "last_seen": "2026-12-03T08:43:13+00:00",
+      "checked_at": "2026-12-03T08:43:13+00:00"
     },
     {
       "id": "spiderfoot",
@@ -62,8 +62,8 @@
       "group": "Hermes",
       "status": "online",
       "detail": "Server 127.0.0.1:5001 aktif",
-      "last_seen": "2026-12-03T08:38:12+00:00",
-      "checked_at": "2026-12-03T08:38:12+00:00"
+      "last_seen": "2026-12-03T08:43:13+00:00",
+      "checked_at": "2026-12-03T08:43:13+00:00"
     },
     {
       "id": "cron_novia",

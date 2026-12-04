@@ -66,22 +66,22 @@
       "checked_at": "2026-12-04T10:03:19+00:00"
     },
     {
-      "checked_at": "2026-12-04T09:19:18+00:00",
-      "detail": "Gagal 06:00 hari ini — WA Web logout (16x berturut-turut)",
-      "group": "Cron Pagi",
       "id": "cron_novia",
-      "last_seen": null,
       "name": "Pesan Pagi · Novia",
-      "status": "offline"
+      "group": "Cron Pagi",
+      "status": "offline",
+      "detail": "Gagal 06:00 hari ini — WA Web logout (16x berturut-turut)",
+      "last_seen": null,
+      "checked_at": "2026-12-04T10:05:37+00:00"
     },
     {
-      "checked_at": "2026-12-04T09:19:18+00:00",
-      "detail": "Terkirim 05:30 hari ini",
-      "group": "Cron Pagi",
       "id": "cron_dutayapping",
-      "last_seen": "2026-12-03T22:27:48+00:00",
       "name": "Pesan Pagi · dutayapping",
-      "status": "online"
+      "group": "Cron Pagi",
+      "status": "online",
+      "detail": "Terkirim 05:30 hari ini",
+      "last_seen": "2026-12-03T22:27:48+00:00",
+      "checked_at": "2026-12-04T10:05:37+00:00"
     }
   ]
 }

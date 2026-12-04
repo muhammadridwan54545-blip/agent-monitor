@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T08:18:16+00:00",
+  "updated_at": "2026-12-04T08:19:41+00:00",
   "credits_simular": 3110,
   "agents": [
     {
@@ -66,7 +66,7 @@
       "checked_at": "2026-12-04T08:18:16+00:00"
     },
     {
-      "checked_at": "2026-12-04T08:16:02+00:00",
+      "checked_at": "2026-12-04T08:19:41+00:00",
       "detail": "Gagal 06:00 hari ini — WA Web logout (16x berturut-turut)",
       "group": "Cron Pagi",
       "id": "cron_novia",
@@ -75,7 +75,7 @@
       "status": "offline"
     },
     {
-      "checked_at": "2026-12-04T08:16:02+00:00",
+      "checked_at": "2026-12-04T08:19:41+00:00",
       "detail": "Terkirim 05:30 hari ini",
       "group": "Cron Pagi",
       "id": "cron_dutayapping",

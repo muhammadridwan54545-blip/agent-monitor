@@ -1,87 +1,87 @@
 {
-  "updated_at": "2026-12-04T08:08:16+00:00",
-  "credits_simular": 3110,
   "agents": [
     {
-      "id": "hermes",
-      "name": "Hermes · senyaa 1.0",
-      "group": "InstaBox",
-      "status": "online",
+      "checked_at": "2026-12-04T08:08:16+00:00",
       "detail": "Gateway running",
+      "group": "InstaBox",
+      "id": "hermes",
       "last_seen": "2026-12-04T08:08:16+00:00",
-      "checked_at": "2026-12-04T08:08:16+00:00"
+      "name": "Hermes \u00b7 senyaa 1.0",
+      "status": "online"
     },
     {
-      "id": "opencode_pc",
-      "name": "OpenCode · PC",
-      "group": "PC",
-      "status": "offline",
+      "checked_at": "2026-12-04T08:08:16+00:00",
       "detail": "OpenCode tidak jalan di PC",
+      "group": "PC",
+      "id": "opencode_pc",
       "last_seen": "2026-12-02T14:13:15+00:00",
-      "checked_at": "2026-12-04T08:08:16+00:00"
+      "name": "OpenCode \u00b7 PC",
+      "status": "offline"
     },
     {
-      "id": "hermes_desktop_pc",
-      "name": "Hermes Desktop · PC",
-      "group": "PC",
-      "status": "offline",
+      "checked_at": "2026-12-04T08:08:16+00:00",
       "detail": "Hermes Desktop tidak jalan di PC",
-      "last_seen": "2026-12-03T08:23:15+00:00",
-      "checked_at": "2026-12-04T08:08:16+00:00"
-    },
-    {
-      "id": "pc",
-      "name": "PC · desktop-ucp2rj0",
       "group": "PC",
-      "status": "online",
-      "detail": "PC nyala (boot 12/04/2026 12:54:05)",
-      "last_seen": "2026-12-04T08:08:16+00:00",
-      "checked_at": "2026-12-04T08:08:16+00:00"
+      "id": "hermes_desktop_pc",
+      "last_seen": "2026-12-03T08:23:15+00:00",
+      "name": "Hermes Desktop \u00b7 PC",
+      "status": "offline"
     },
     {
+      "checked_at": "2026-12-04T08:08:16+00:00",
+      "detail": "PC nyala (boot 12/04/2026 12:54:05)",
+      "group": "PC",
+      "id": "pc",
+      "last_seen": "2026-12-04T08:08:16+00:00",
+      "name": "PC \u00b7 desktop-ucp2rj0",
+      "status": "online"
+    },
+    {
+      "checked_at": "2026-12-04T08:08:16+00:00",
       "detail": "Box asleep (hemat kredit)",
       "group": "Simular",
       "id": "box_main",
       "last_seen": "2026-12-03T04:03:14+00:00",
-      "name": "Simular Box · main",
-      "status": "offline",
-      "checked_at": "2026-12-04T08:08:16+00:00"
+      "name": "Simular Box \u00b7 main",
+      "status": "offline"
     },
     {
-      "id": "thx01",
-      "name": "THX-01 · Scam Detector",
-      "group": "Hermes",
-      "status": "online",
+      "checked_at": "2026-12-04T08:08:16+00:00",
       "detail": "Server 127.0.0.1:8095 aktif",
-      "last_seen": "2026-12-04T08:08:16+00:00",
-      "checked_at": "2026-12-04T08:08:16+00:00"
-    },
-    {
-      "id": "spiderfoot",
-      "name": "SpiderFoot · OSINT",
       "group": "Hermes",
-      "status": "online",
-      "detail": "Server 127.0.0.1:5001 aktif",
+      "id": "thx01",
       "last_seen": "2026-12-04T08:08:16+00:00",
-      "checked_at": "2026-12-04T08:08:16+00:00"
+      "name": "THX-01 \u00b7 Scam Detector",
+      "status": "online"
     },
     {
+      "checked_at": "2026-12-04T08:08:16+00:00",
+      "detail": "Server 127.0.0.1:5001 aktif",
+      "group": "Hermes",
+      "id": "spiderfoot",
+      "last_seen": "2026-12-04T08:08:16+00:00",
+      "name": "SpiderFoot \u00b7 OSINT",
+      "status": "online"
+    },
+    {
+      "checked_at": "2026-12-04T08:09:43+00:00",
+      "detail": "Gagal 06:00 hari ini \u2014 WA Web logout (16x berturut-turut)",
+      "group": "Cron Pagi",
       "id": "cron_novia",
-      "name": "Pesan Pagi · Novia",
-      "group": "Cron Pagi",
-      "status": "offline",
-      "detail": "Gagal 06:00 hari ini — WA Web logout (16x berturut-turut)",
       "last_seen": null,
-      "checked_at": "2026-12-04T07:08:17+00:00"
+      "name": "Pesan Pagi \u00b7 Novia",
+      "status": "offline"
     },
     {
-      "id": "cron_dutayapping",
-      "name": "Pesan Pagi · dutayapping",
-      "group": "Cron Pagi",
-      "status": "online",
+      "checked_at": "2026-12-04T08:09:43+00:00",
       "detail": "Terkirim 05:30 hari ini",
+      "group": "Cron Pagi",
+      "id": "cron_dutayapping",
       "last_seen": "2026-12-03T22:27:48+00:00",
-      "checked_at": "2026-12-04T07:08:17+00:00"
+      "name": "Pesan Pagi \u00b7 dutayapping",
+      "status": "online"
     }
-  ]
+  ],
+  "credits_simular": 3110,
+  "updated_at": "2026-12-04T08:08:16+00:00"
 }

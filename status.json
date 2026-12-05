@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T17:03:14+00:00",
-  "credits_simular": null,
+  "updated_at": "2026-12-05T17:08:20+00:00",
+  "credits_simular": 3110,
   "agents": [
     {
       "id": "hermes",
@@ -8,8 +8,8 @@
       "group": "InstaBox",
       "status": "online",
       "detail": "Gateway running",
-      "last_seen": "2026-12-05T17:03:14+00:00",
-      "checked_at": "2026-12-05T17:03:14+00:00"
+      "last_seen": "2026-12-05T17:08:20+00:00",
+      "checked_at": "2026-12-05T17:08:20+00:00"
     },
     {
       "id": "opencode_pc",
@@ -18,7 +18,7 @@
       "status": "offline",
       "detail": "Ikut mati karena PC off",
       "last_seen": "2026-12-04T20:23:16+00:00",
-      "checked_at": "2026-12-05T17:03:14+00:00"
+      "checked_at": "2026-12-05T17:08:20+00:00"
     },
     {
       "id": "hermes_desktop_pc",
@@ -27,7 +27,7 @@
       "status": "offline",
       "detail": "Ikut mati karena PC off",
       "last_seen": "2026-12-04T10:23:14+00:00",
-      "checked_at": "2026-12-05T17:03:14+00:00"
+      "checked_at": "2026-12-05T17:08:20+00:00"
     },
     {
       "id": "pc",
@@ -36,16 +36,16 @@
       "status": "offline",
       "detail": "PC mati / tidak terjangkau (SSH gagal)",
       "last_seen": "2026-12-05T12:38:16+00:00",
-      "checked_at": "2026-12-05T17:03:14+00:00"
+      "checked_at": "2026-12-05T17:08:20+00:00"
     },
     {
-      "detail": "Box asleep (hemat kredit) (data Simular terakhir >45 mnt)",
+      "detail": "Box asleep (hemat kredit)",
       "group": "Simular",
       "id": "box_main",
       "last_seen": "2026-12-05T03:33:13+00:00",
       "name": "Simular Box · main",
-      "status": "unknown",
-      "checked_at": "2026-12-05T17:03:14+00:00"
+      "status": "offline",
+      "checked_at": "2026-12-05T17:08:20+00:00"
     },
     {
       "id": "thx01",
@@ -54,7 +54,7 @@
       "status": "offline",
       "detail": "Server 8095 tidak jalan",
       "last_seen": "2026-12-04T08:43:15+00:00",
-      "checked_at": "2026-12-05T17:03:14+00:00"
+      "checked_at": "2026-12-05T17:08:20+00:00"
     },
     {
       "id": "spiderfoot",
@@ -63,7 +63,7 @@
       "status": "offline",
       "detail": "Server 5001 tidak jalan",
       "last_seen": "2026-12-04T08:43:15+00:00",
-      "checked_at": "2026-12-05T17:03:14+00:00"
+      "checked_at": "2026-12-05T17:08:20+00:00"
     },
     {
       "id": "cron_novia",

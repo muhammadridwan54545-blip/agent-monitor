@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T15:08:15+00:00",
+  "updated_at": "2026-12-06T15:13:13+00:00",
   "credits_simular": null,
   "agents": [
     {
@@ -9,34 +9,34 @@
       "status": "offline",
       "detail": "Mesin InstaBox suspended (auto-suspend 30 mnt idle)",
       "last_seen": "2026-12-06T15:03:17+00:00",
-      "checked_at": "2026-12-06T15:08:15+00:00"
+      "checked_at": "2026-12-06T15:13:13+00:00"
     },
     {
       "id": "opencode_pc",
       "name": "OpenCode · PC",
       "group": "PC",
       "status": "offline",
-      "detail": "Ikut mati karena PC off",
+      "detail": "OpenCode tidak jalan di PC",
       "last_seen": "2026-12-06T08:18:15+00:00",
-      "checked_at": "2026-12-06T15:08:15+00:00"
+      "checked_at": "2026-12-06T15:13:13+00:00"
     },
     {
       "id": "hermes_desktop_pc",
       "name": "Hermes Desktop · PC",
       "group": "PC",
       "status": "offline",
-      "detail": "Ikut mati karena PC off",
+      "detail": "Hermes Desktop tidak jalan di PC",
       "last_seen": "2026-12-04T10:23:14+00:00",
-      "checked_at": "2026-12-06T15:08:15+00:00"
+      "checked_at": "2026-12-06T15:13:13+00:00"
     },
     {
       "id": "pc",
       "name": "PC · desktop-ucp2rj0",
       "group": "PC",
-      "status": "offline",
-      "detail": "PC mati / tidak terjangkau (SSH gagal)",
-      "last_seen": "2026-12-06T14:58:17+00:00",
-      "checked_at": "2026-12-06T15:08:15+00:00"
+      "status": "online",
+      "detail": "PC nyala (boot 12/06/2026 22:05:03)",
+      "last_seen": "2026-12-06T15:13:13+00:00",
+      "checked_at": "2026-12-06T15:13:13+00:00"
     },
     {
       "detail": "Box asleep (hemat kredit) (data Simular terakhir >45 mnt)",
@@ -45,7 +45,7 @@
       "last_seen": "2026-12-06T09:08:17+00:00",
       "name": "Simular Box · main",
       "status": "unknown",
-      "checked_at": "2026-12-06T15:08:15+00:00"
+      "checked_at": "2026-12-06T15:13:13+00:00"
     },
     {
       "id": "thx01",
@@ -54,7 +54,7 @@
       "status": "offline",
       "detail": "Ikut mati karena mesin Hermes suspend",
       "last_seen": "2026-12-04T08:43:15+00:00",
-      "checked_at": "2026-12-06T15:08:15+00:00"
+      "checked_at": "2026-12-06T15:13:13+00:00"
     },
     {
       "id": "spiderfoot",
@@ -63,7 +63,7 @@
       "status": "offline",
       "detail": "Ikut mati karena mesin Hermes suspend",
       "last_seen": "2026-12-04T08:43:15+00:00",
-      "checked_at": "2026-12-06T15:08:15+00:00"
+      "checked_at": "2026-12-06T15:13:13+00:00"
     },
     {
       "id": "cron_novia",

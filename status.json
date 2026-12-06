@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T16:33:14+00:00",
+  "updated_at": "2026-12-06T16:38:13+00:00",
   "credits_simular": null,
   "agents": [
     {
@@ -8,8 +8,8 @@
       "group": "InstaBox",
       "status": "online",
       "detail": "Gateway running",
-      "last_seen": "2026-12-06T16:33:14+00:00",
-      "checked_at": "2026-12-06T16:33:14+00:00"
+      "last_seen": "2026-12-06T16:38:13+00:00",
+      "checked_at": "2026-12-06T16:38:13+00:00"
     },
     {
       "id": "opencode_pc",
@@ -18,7 +18,7 @@
       "status": "offline",
       "detail": "OpenCode tidak jalan di PC",
       "last_seen": "2026-12-06T08:18:15+00:00",
-      "checked_at": "2026-12-06T16:33:14+00:00"
+      "checked_at": "2026-12-06T16:38:13+00:00"
     },
     {
       "id": "hermes_desktop_pc",
@@ -27,7 +27,7 @@
       "status": "offline",
       "detail": "Hermes Desktop tidak jalan di PC",
       "last_seen": "2026-12-06T15:33:15+00:00",
-      "checked_at": "2026-12-06T16:33:14+00:00"
+      "checked_at": "2026-12-06T16:38:13+00:00"
     },
     {
       "id": "pc",
@@ -35,8 +35,8 @@
       "group": "PC",
       "status": "online",
       "detail": "PC nyala (boot 12/06/2026 22:05:03)",
-      "last_seen": "2026-12-06T16:33:14+00:00",
-      "checked_at": "2026-12-06T16:33:14+00:00"
+      "last_seen": "2026-12-06T16:38:13+00:00",
+      "checked_at": "2026-12-06T16:38:13+00:00"
     },
     {
       "detail": "Box asleep (hemat kredit) (data Simular terakhir >45 mnt)",
@@ -45,7 +45,7 @@
       "last_seen": "2026-12-06T09:08:17+00:00",
       "name": "Simular Box · main",
       "status": "unknown",
-      "checked_at": "2026-12-06T16:33:14+00:00"
+      "checked_at": "2026-12-06T16:38:13+00:00"
     },
     {
       "id": "thx01",
@@ -54,7 +54,7 @@
       "status": "offline",
       "detail": "Server 8095 tidak jalan",
       "last_seen": "2026-12-04T08:43:15+00:00",
-      "checked_at": "2026-12-06T16:33:14+00:00"
+      "checked_at": "2026-12-06T16:38:13+00:00"
     },
     {
       "id": "spiderfoot",
@@ -63,7 +63,7 @@
       "status": "offline",
       "detail": "Server 5001 tidak jalan",
       "last_seen": "2026-12-04T08:43:15+00:00",
-      "checked_at": "2026-12-06T16:33:14+00:00"
+      "checked_at": "2026-12-06T16:38:13+00:00"
     },
     {
       "id": "cron_novia",

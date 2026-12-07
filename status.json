@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T04:48:13+00:00",
+  "updated_at": "2026-12-07T04:53:13+00:00",
   "credits_simular": 2827,
   "agents": [
     {
@@ -8,35 +8,35 @@
       "group": "InstaBox",
       "status": "online",
       "detail": "Gateway running",
-      "last_seen": "2026-12-07T04:48:13+00:00",
-      "checked_at": "2026-12-07T04:48:13+00:00"
+      "last_seen": "2026-12-07T04:53:13+00:00",
+      "checked_at": "2026-12-07T04:53:13+00:00"
     },
     {
       "id": "opencode_pc",
       "name": "OpenCode · PC",
       "group": "PC",
       "status": "offline",
-      "detail": "Ikut mati karena PC off",
+      "detail": "OpenCode tidak jalan di PC",
       "last_seen": "2026-12-06T08:18:15+00:00",
-      "checked_at": "2026-12-07T04:48:13+00:00"
+      "checked_at": "2026-12-07T04:53:13+00:00"
     },
     {
       "id": "hermes_desktop_pc",
       "name": "Hermes Desktop · PC",
       "group": "PC",
       "status": "offline",
-      "detail": "Ikut mati karena PC off",
+      "detail": "Hermes Desktop tidak jalan di PC",
       "last_seen": "2026-12-06T15:33:15+00:00",
-      "checked_at": "2026-12-07T04:48:13+00:00"
+      "checked_at": "2026-12-07T04:53:13+00:00"
     },
     {
       "id": "pc",
       "name": "PC · desktop-ucp2rj0",
       "group": "PC",
-      "status": "offline",
-      "detail": "PC mati / tidak terjangkau (SSH gagal)",
-      "last_seen": "2026-12-06T17:28:16+00:00",
-      "checked_at": "2026-12-07T04:48:13+00:00"
+      "status": "online",
+      "detail": "PC nyala (boot 12/07/2026 11:50:06)",
+      "last_seen": "2026-12-07T04:53:13+00:00",
+      "checked_at": "2026-12-07T04:53:13+00:00"
     },
     {
       "id": "box_main",
@@ -45,7 +45,7 @@
       "status": "offline",
       "detail": "Box asleep (hemat kredit)",
       "last_seen": "2026-12-06T09:08:17+00:00",
-      "checked_at": "2026-12-07T04:48:13+00:00"
+      "checked_at": "2026-12-07T04:53:13+00:00"
     },
     {
       "id": "thx01",
@@ -53,8 +53,8 @@
       "group": "Hermes",
       "status": "online",
       "detail": "Server 127.0.0.1:8095 aktif",
-      "last_seen": "2026-12-07T04:48:13+00:00",
-      "checked_at": "2026-12-07T04:48:13+00:00"
+      "last_seen": "2026-12-07T04:53:13+00:00",
+      "checked_at": "2026-12-07T04:53:13+00:00"
     },
     {
       "id": "spiderfoot",
@@ -63,7 +63,7 @@
       "status": "offline",
       "detail": "Server 5001 tidak jalan",
       "last_seen": "2026-12-04T08:43:15+00:00",
-      "checked_at": "2026-12-07T04:48:13+00:00"
+      "checked_at": "2026-12-07T04:53:13+00:00"
     },
     {
       "id": "cron_novia",

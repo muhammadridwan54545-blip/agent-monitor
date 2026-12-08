@@ -1,87 +1,87 @@
 {
-  "updated_at": "2026-12-08T10:43:12+00:00",
-  "credits_simular": 2827,
-  "agents": [
-    {
-      "id": "hermes",
-      "name": "Hermes · senyaa 1.0",
-      "group": "InstaBox",
-      "status": "online",
-      "detail": "Gateway running",
-      "last_seen": "2026-12-08T10:43:12+00:00",
-      "checked_at": "2026-12-08T10:43:12+00:00"
-    },
-    {
-      "id": "opencode_pc",
-      "name": "OpenCode · PC",
-      "group": "PC",
-      "status": "offline",
-      "detail": "OpenCode tidak jalan di PC",
-      "last_seen": "2026-12-06T08:18:15+00:00",
-      "checked_at": "2026-12-08T10:43:12+00:00"
-    },
-    {
-      "id": "hermes_desktop_pc",
-      "name": "Hermes Desktop · PC",
-      "group": "PC",
-      "status": "offline",
-      "detail": "Hermes Desktop tidak jalan di PC",
-      "last_seen": "2026-12-06T15:33:15+00:00",
-      "checked_at": "2026-12-08T10:43:12+00:00"
-    },
-    {
-      "id": "pc",
-      "name": "PC · desktop-ucp2rj0",
-      "group": "PC",
-      "status": "online",
-      "detail": "PC nyala (boot 12/08/2026 16:33:17)",
-      "last_seen": "2026-12-08T10:43:12+00:00",
-      "checked_at": "2026-12-08T10:43:12+00:00"
-    },
-    {
-      "id": "box_main",
-      "name": "Simular Box · main",
-      "group": "Simular",
-      "status": "offline",
-      "detail": "Box asleep (hemat kredit)",
-      "last_seen": "2026-12-06T09:08:17+00:00",
-      "checked_at": "2026-12-08T10:43:12+00:00"
-    },
-    {
-      "id": "thx01",
-      "name": "THX-01 · Scam Detector",
-      "group": "Hermes",
-      "status": "online",
-      "detail": "Server 127.0.0.1:8095 aktif",
-      "last_seen": "2026-12-08T10:43:12+00:00",
-      "checked_at": "2026-12-08T10:43:12+00:00"
-    },
-    {
-      "id": "spiderfoot",
-      "name": "SpiderFoot · OSINT",
-      "group": "Hermes",
-      "status": "offline",
-      "detail": "Server 5001 tidak jalan",
-      "last_seen": "2026-12-04T08:43:15+00:00",
-      "checked_at": "2026-12-08T10:43:12+00:00"
-    },
-    {
-      "id": "cron_novia",
-      "name": "Pesan Pagi · Novia",
-      "group": "Cron Pagi",
-      "status": "offline",
-      "detail": "Gagal 06:00 8 Des — WA Web logout (20x berturut-turut)",
-      "last_seen": null,
-      "checked_at": "2026-12-08T10:13:13+00:00"
-    },
-    {
-      "id": "cron_dutayapping",
-      "name": "Pesan Pagi · dutayapping",
-      "group": "Cron Pagi",
-      "status": "online",
-      "detail": "Terkirim 05:30 hari ini",
-      "last_seen": "2026-12-07T22:27:41+00:00",
-      "checked_at": "2026-12-08T10:13:13+00:00"
-    }
-  ]
+ "updated_at": "2026-12-08T10:43:12+00:00",
+ "credits_simular": 2827,
+ "agents": [
+  {
+   "id": "hermes",
+   "name": "Hermes · senyaa 1.0",
+   "group": "InstaBox",
+   "status": "online",
+   "detail": "Gateway running",
+   "last_seen": "2026-12-08T10:43:12+00:00",
+   "checked_at": "2026-12-08T10:43:12+00:00"
+  },
+  {
+   "id": "opencode_pc",
+   "name": "OpenCode · PC",
+   "group": "PC",
+   "status": "offline",
+   "detail": "OpenCode tidak jalan di PC",
+   "last_seen": "2026-12-06T08:18:15+00:00",
+   "checked_at": "2026-12-08T10:43:12+00:00"
+  },
+  {
+   "id": "hermes_desktop_pc",
+   "name": "Hermes Desktop · PC",
+   "group": "PC",
+   "status": "offline",
+   "detail": "Hermes Desktop tidak jalan di PC",
+   "last_seen": "2026-12-06T15:33:15+00:00",
+   "checked_at": "2026-12-08T10:43:12+00:00"
+  },
+  {
+   "id": "pc",
+   "name": "PC · desktop-ucp2rj0",
+   "group": "PC",
+   "status": "online",
+   "detail": "PC nyala (boot 12/08/2026 16:33:17)",
+   "last_seen": "2026-12-08T10:43:12+00:00",
+   "checked_at": "2026-12-08T10:43:12+00:00"
+  },
+  {
+   "id": "box_main",
+   "name": "Simular Box · main",
+   "group": "Simular",
+   "status": "offline",
+   "detail": "Box asleep (hemat kredit)",
+   "last_seen": "2026-12-06T09:08:17+00:00",
+   "checked_at": "2026-12-08T10:43:12+00:00"
+  },
+  {
+   "id": "thx01",
+   "name": "THX-01 · Scam Detector",
+   "group": "Hermes",
+   "status": "online",
+   "detail": "Server 127.0.0.1:8095 aktif",
+   "last_seen": "2026-12-08T10:43:12+00:00",
+   "checked_at": "2026-12-08T10:43:12+00:00"
+  },
+  {
+   "id": "spiderfoot",
+   "name": "SpiderFoot · OSINT",
+   "group": "Hermes",
+   "status": "offline",
+   "detail": "Server 5001 tidak jalan",
+   "last_seen": "2026-12-04T08:43:15+00:00",
+   "checked_at": "2026-12-08T10:43:12+00:00"
+  },
+  {
+   "id": "cron_novia",
+   "name": "Pesan Pagi · Novia",
+   "group": "Cron Pagi",
+   "status": "offline",
+   "detail": "Gagal 06:00 8 Des — WA Web logout (20x berturut-turut)",
+   "last_seen": null,
+   "checked_at": "2026-12-08T10:43:12+00:00"
+  },
+  {
+   "id": "cron_dutayapping",
+   "name": "Pesan Pagi · dutayapping",
+   "group": "Cron Pagi",
+   "status": "online",
+   "detail": "Terkirim 05:30 hari ini",
+   "last_seen": "2026-12-07T22:27:41+00:00",
+   "checked_at": "2026-12-08T10:43:12+00:00"
+  }
+ ]
 }

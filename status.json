@@ -70,9 +70,9 @@
       "name": "Pesan Pagi · Novia",
       "group": "Cron Pagi",
       "status": "offline",
-      "detail": "Gagal 06:00 8 Des — WA Web logout (20x berturut-turut)",
+      "detail": "Gagal 06:00 9 Des — WA Web logout (21x berturut-turut)",
       "last_seen": null,
-      "checked_at": "2026-12-08T22:49:10+00:00"
+      "checked_at": "2026-12-08T23:04:40.916062+00:00"
     },
     {
       "id": "cron_dutayapping",

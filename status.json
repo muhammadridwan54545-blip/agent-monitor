@@ -72,16 +72,16 @@
       "status": "offline",
       "detail": "Gagal 06:00 9 Des — WA Web logout (21x berturut-turut)",
       "last_seen": null,
-      "checked_at": "2026-12-09T17:13:16+00:00"
+      "checked_at": "2026-12-09T17:24:17+00:00"
     },
     {
       "id": "cron_dutayapping",
       "name": "Pesan Pagi · dutayapping",
       "group": "Cron Pagi",
       "status": "online",
-      "detail": "Terkirim 05:30 hari ini — 14 hari berturut-turut",
+      "detail": "Terkirim 05:30 9 Des — 14 hari berturut-turut",
       "last_seen": "2026-12-08T22:27:49+00:00",
-      "checked_at": "2026-12-09T17:13:16+00:00"
+      "checked_at": "2026-12-09T17:24:17+00:00"
     }
   ]
 }

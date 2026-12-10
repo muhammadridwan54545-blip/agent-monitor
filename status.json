@@ -4,7 +4,7 @@
   "agents": [
     {
       "id": "hermes",
-      "name": "Hermes · senyaa 1.0",
+      "name": "Hermes \u00b7 senyaa 1.0",
       "group": "InstaBox",
       "status": "online",
       "detail": "Gateway running",
@@ -13,7 +13,7 @@
     },
     {
       "id": "opencode_pc",
-      "name": "OpenCode · PC",
+      "name": "OpenCode \u00b7 PC",
       "group": "PC",
       "status": "offline",
       "detail": "Ikut mati karena PC off",
@@ -22,7 +22,7 @@
     },
     {
       "id": "hermes_desktop_pc",
-      "name": "Hermes Desktop · PC",
+      "name": "Hermes Desktop \u00b7 PC",
       "group": "PC",
       "status": "offline",
       "detail": "Ikut mati karena PC off",
@@ -31,7 +31,7 @@
     },
     {
       "id": "pc",
-      "name": "PC · desktop-ucp2rj0",
+      "name": "PC \u00b7 desktop-ucp2rj0",
       "group": "PC",
       "status": "offline",
       "detail": "PC mati / tidak terjangkau (SSH gagal)",
@@ -43,13 +43,13 @@
       "group": "Simular",
       "id": "box_main",
       "last_seen": "2026-12-09T02:33:19+00:00",
-      "name": "Simular Box · main",
+      "name": "Simular Box \u00b7 main",
       "status": "offline",
       "checked_at": "2026-12-10T12:18:15+00:00"
     },
     {
       "id": "thx01",
-      "name": "THX-01 · Scam Detector",
+      "name": "THX-01 \u00b7 Scam Detector",
       "group": "Hermes",
       "status": "online",
       "detail": "Server 127.0.0.1:8095 aktif",
@@ -58,7 +58,7 @@
     },
     {
       "id": "spiderfoot",
-      "name": "SpiderFoot · OSINT",
+      "name": "SpiderFoot \u00b7 OSINT",
       "group": "Hermes",
       "status": "offline",
       "detail": "Server 5001 tidak jalan",
@@ -67,21 +67,21 @@
     },
     {
       "id": "cron_novia",
-      "name": "Pesan Pagi · Novia",
+      "name": "Pesan Pagi \u00b7 Novia",
       "group": "Cron Pagi",
       "status": "offline",
-      "detail": "Gagal 06:00 hari ini — WA Web logout (22x berturut-turut)",
+      "detail": "Gagal 06:00 hari ini \u2014 WA Web logout (22x berturut-turut)",
       "last_seen": null,
-      "checked_at": "2026-12-10T11:23:54+00:00"
+      "checked_at": "2026-12-10T12:19:11+00:00"
     },
     {
       "id": "cron_dutayapping",
-      "name": "Pesan Pagi · dutayapping",
+      "name": "Pesan Pagi \u00b7 dutayapping",
       "group": "Cron Pagi",
       "status": "online",
-      "detail": "Terkirim 05:30 hari ini — 15 hari berturut-turut",
+      "detail": "Terkirim 05:30 hari ini \u2014 15 hari berturut-turut",
       "last_seen": "2026-12-09T22:28:04+00:00",
-      "checked_at": "2026-12-10T11:23:54+00:00"
+      "checked_at": "2026-12-10T12:19:11+00:00"
     }
   ]
 }

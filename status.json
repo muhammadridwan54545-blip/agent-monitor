@@ -1,85 +1,85 @@
 {
-  "updated_at": "2026-12-10T12:18:15+00:00",
+  "updated_at": "2026-12-10T12:23:14+00:00",
   "credits_simular": 2827,
   "agents": [
     {
       "id": "hermes",
-      "name": "Hermes \u00b7 senyaa 1.0",
+      "name": "Hermes · senyaa 1.0",
       "group": "InstaBox",
       "status": "online",
       "detail": "Gateway running",
-      "last_seen": "2026-12-10T12:18:15+00:00",
-      "checked_at": "2026-12-10T12:18:15+00:00"
+      "last_seen": "2026-12-10T12:23:14+00:00",
+      "checked_at": "2026-12-10T12:23:14+00:00"
     },
     {
       "id": "opencode_pc",
-      "name": "OpenCode \u00b7 PC",
+      "name": "OpenCode · PC",
       "group": "PC",
       "status": "offline",
       "detail": "Ikut mati karena PC off",
       "last_seen": "2026-12-09T19:33:15+00:00",
-      "checked_at": "2026-12-10T12:18:15+00:00"
+      "checked_at": "2026-12-10T12:23:14+00:00"
     },
     {
       "id": "hermes_desktop_pc",
-      "name": "Hermes Desktop \u00b7 PC",
+      "name": "Hermes Desktop · PC",
       "group": "PC",
       "status": "offline",
       "detail": "Ikut mati karena PC off",
       "last_seen": "2026-12-06T15:33:15+00:00",
-      "checked_at": "2026-12-10T12:18:15+00:00"
+      "checked_at": "2026-12-10T12:23:14+00:00"
     },
     {
       "id": "pc",
-      "name": "PC \u00b7 desktop-ucp2rj0",
+      "name": "PC · desktop-ucp2rj0",
       "group": "PC",
       "status": "offline",
       "detail": "PC mati / tidak terjangkau (SSH gagal)",
       "last_seen": "2026-12-10T11:13:13+00:00",
-      "checked_at": "2026-12-10T12:18:15+00:00"
+      "checked_at": "2026-12-10T12:23:14+00:00"
     },
     {
       "detail": "Box asleep (hemat kredit)",
       "group": "Simular",
       "id": "box_main",
       "last_seen": "2026-12-09T02:33:19+00:00",
-      "name": "Simular Box \u00b7 main",
+      "name": "Simular Box · main",
       "status": "offline",
-      "checked_at": "2026-12-10T12:18:15+00:00"
+      "checked_at": "2026-12-10T12:23:14+00:00"
     },
     {
       "id": "thx01",
-      "name": "THX-01 \u00b7 Scam Detector",
+      "name": "THX-01 · Scam Detector",
       "group": "Hermes",
       "status": "online",
       "detail": "Server 127.0.0.1:8095 aktif",
-      "last_seen": "2026-12-10T12:18:15+00:00",
-      "checked_at": "2026-12-10T12:18:15+00:00"
+      "last_seen": "2026-12-10T12:23:14+00:00",
+      "checked_at": "2026-12-10T12:23:14+00:00"
     },
     {
       "id": "spiderfoot",
-      "name": "SpiderFoot \u00b7 OSINT",
+      "name": "SpiderFoot · OSINT",
       "group": "Hermes",
       "status": "offline",
       "detail": "Server 5001 tidak jalan",
       "last_seen": "2026-12-04T08:43:15+00:00",
-      "checked_at": "2026-12-10T12:18:15+00:00"
+      "checked_at": "2026-12-10T12:23:14+00:00"
     },
     {
       "id": "cron_novia",
-      "name": "Pesan Pagi \u00b7 Novia",
+      "name": "Pesan Pagi · Novia",
       "group": "Cron Pagi",
       "status": "offline",
-      "detail": "Gagal 06:00 hari ini \u2014 WA Web logout (22x berturut-turut)",
+      "detail": "Gagal 06:00 hari ini — WA Web logout (22x berturut-turut)",
       "last_seen": null,
       "checked_at": "2026-12-10T12:19:11+00:00"
     },
     {
       "id": "cron_dutayapping",
-      "name": "Pesan Pagi \u00b7 dutayapping",
+      "name": "Pesan Pagi · dutayapping",
       "group": "Cron Pagi",
       "status": "online",
-      "detail": "Terkirim 05:30 hari ini \u2014 15 hari berturut-turut",
+      "detail": "Terkirim 05:30 hari ini — 15 hari berturut-turut",
       "last_seen": "2026-12-09T22:28:04+00:00",
       "checked_at": "2026-12-10T12:19:11+00:00"
     }

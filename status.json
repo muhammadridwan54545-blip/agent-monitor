@@ -1,87 +1,87 @@
 {
- "updated_at": "2026-12-11T19:28:21+00:00",
- "credits_simular": 2618,
- "agents": [
-  {
-   "id": "hermes",
-   "name": "Hermes · senyaa 1.0",
-   "group": "InstaBox",
-   "status": "offline",
-   "detail": "Mesin InstaBox suspended (auto-suspend 30 mnt idle)",
-   "last_seen": "2026-12-11T19:08:15+00:00",
-   "checked_at": "2026-12-11T19:28:21+00:00"
-  },
-  {
-   "id": "opencode_pc",
-   "name": "OpenCode · PC",
-   "group": "PC",
-   "status": "offline",
-   "detail": "Ikut mati karena PC off",
-   "last_seen": "2026-12-09T19:33:15+00:00",
-   "checked_at": "2026-12-11T19:28:21+00:00"
-  },
-  {
-   "id": "hermes_desktop_pc",
-   "name": "Hermes Desktop · PC",
-   "group": "PC",
-   "status": "offline",
-   "detail": "Ikut mati karena PC off",
-   "last_seen": "2026-12-06T15:33:15+00:00",
-   "checked_at": "2026-12-11T19:28:21+00:00"
-  },
-  {
-   "id": "pc",
-   "name": "PC · desktop-ucp2rj0",
-   "group": "PC",
-   "status": "offline",
-   "detail": "PC mati / tidak terjangkau (SSH gagal)",
-   "last_seen": "2026-12-11T11:33:15+00:00",
-   "checked_at": "2026-12-11T19:28:21+00:00"
-  },
-  {
-   "id": "box_main",
-   "name": "Simular Box · main",
-   "group": "Simular",
-   "status": "offline",
-   "detail": "Box asleep (hemat kredit)",
-   "last_seen": "2026-12-10T18:03:22+00:00",
-   "checked_at": "2026-12-11T19:28:21+00:00"
-  },
-  {
-   "id": "thx01",
-   "name": "THX-01 · Scam Detector",
-   "group": "Hermes",
-   "status": "offline",
-   "detail": "Ikut mati karena mesin Hermes suspend",
-   "last_seen": "2026-12-11T19:08:15+00:00",
-   "checked_at": "2026-12-11T19:28:21+00:00"
-  },
-  {
-   "id": "spiderfoot",
-   "name": "SpiderFoot · OSINT",
-   "group": "Hermes",
-   "status": "offline",
-   "detail": "Ikut mati karena mesin Hermes suspend",
-   "last_seen": "2026-12-04T08:43:15+00:00",
-   "checked_at": "2026-12-11T19:28:21+00:00"
-  },
-  {
-   "id": "cron_novia",
-   "name": "Pesan Pagi · Novia",
-   "group": "Cron Pagi",
-   "status": "offline",
-   "detail": "Gagal 06:00 11 Des — WA Web logout (23x berturut-turut)",
-   "last_seen": null,
-   "checked_at": "2026-12-12T02:29:00+07:00"
-  },
-  {
-   "id": "cron_dutayapping",
-   "name": "Pesan Pagi · dutayapping",
-   "group": "Cron Pagi",
-   "status": "online",
-   "detail": "Terkirim 05:30 11 Des — 16 hari berturut-turut",
-   "last_seen": "2026-12-10T22:27:49+00:00",
-   "checked_at": "2026-12-12T02:29:00+07:00"
-  }
- ]
+  "updated_at": "2026-12-11T19:33:16+00:00",
+  "credits_simular": 2618,
+  "agents": [
+    {
+      "id": "hermes",
+      "name": "Hermes · senyaa 1.0",
+      "group": "InstaBox",
+      "status": "offline",
+      "detail": "Mesin InstaBox suspended (auto-suspend 30 mnt idle)",
+      "last_seen": "2026-12-11T19:08:15+00:00",
+      "checked_at": "2026-12-11T19:33:16+00:00"
+    },
+    {
+      "id": "opencode_pc",
+      "name": "OpenCode · PC",
+      "group": "PC",
+      "status": "offline",
+      "detail": "Ikut mati karena PC off",
+      "last_seen": "2026-12-09T19:33:15+00:00",
+      "checked_at": "2026-12-11T19:33:16+00:00"
+    },
+    {
+      "id": "hermes_desktop_pc",
+      "name": "Hermes Desktop · PC",
+      "group": "PC",
+      "status": "offline",
+      "detail": "Ikut mati karena PC off",
+      "last_seen": "2026-12-06T15:33:15+00:00",
+      "checked_at": "2026-12-11T19:33:16+00:00"
+    },
+    {
+      "id": "pc",
+      "name": "PC · desktop-ucp2rj0",
+      "group": "PC",
+      "status": "offline",
+      "detail": "PC mati / tidak terjangkau (SSH gagal)",
+      "last_seen": "2026-12-11T11:33:15+00:00",
+      "checked_at": "2026-12-11T19:33:16+00:00"
+    },
+    {
+      "id": "box_main",
+      "name": "Simular Box · main",
+      "group": "Simular",
+      "status": "offline",
+      "detail": "Box asleep (hemat kredit)",
+      "last_seen": "2026-12-10T18:03:22+00:00",
+      "checked_at": "2026-12-11T19:33:16+00:00"
+    },
+    {
+      "id": "thx01",
+      "name": "THX-01 · Scam Detector",
+      "group": "Hermes",
+      "status": "offline",
+      "detail": "Ikut mati karena mesin Hermes suspend",
+      "last_seen": "2026-12-11T19:08:15+00:00",
+      "checked_at": "2026-12-11T19:33:16+00:00"
+    },
+    {
+      "id": "spiderfoot",
+      "name": "SpiderFoot · OSINT",
+      "group": "Hermes",
+      "status": "offline",
+      "detail": "Ikut mati karena mesin Hermes suspend",
+      "last_seen": "2026-12-04T08:43:15+00:00",
+      "checked_at": "2026-12-11T19:33:16+00:00"
+    },
+    {
+      "id": "cron_novia",
+      "name": "Pesan Pagi · Novia",
+      "group": "Cron Pagi",
+      "status": "offline",
+      "detail": "Gagal 06:00 11 Des — WA Web logout (23x berturut-turut)",
+      "last_seen": null,
+      "checked_at": "2026-12-12T02:29:00+07:00"
+    },
+    {
+      "id": "cron_dutayapping",
+      "name": "Pesan Pagi · dutayapping",
+      "group": "Cron Pagi",
+      "status": "online",
+      "detail": "Terkirim 05:30 11 Des — 16 hari berturut-turut",
+      "last_seen": "2026-12-10T22:27:49+00:00",
+      "checked_at": "2026-12-12T02:29:00+07:00"
+    }
+  ]
 }

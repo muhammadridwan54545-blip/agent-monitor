@@ -70,9 +70,9 @@
       "name": "Pesan Pagi · Novia",
       "group": "Cron Pagi",
       "status": "offline",
-      "detail": "Gagal 06:00 12 Des — WA Web logout (24x berturut-turut)",
+      "detail": "Gagal 06:00 13 Des — WA Web logout (25x berturut-turut)",
       "last_seen": null,
-      "checked_at": "2026-12-12T15:58:16+00:00"
+      "checked_at": "2026-12-12T23:04:16+00:00"
     },
     {
       "id": "cron_dutayapping",
@@ -81,7 +81,7 @@
       "status": "online",
       "detail": "Terkirim 05:30 13 Des — 18 hari berturut-turut",
       "last_seen": "2026-12-12T22:28:00+00:00",
-      "checked_at": "2026-12-12T22:28:46+00:00"
+      "checked_at": "2026-12-12T23:04:16+00:00"
     }
   ]
 }

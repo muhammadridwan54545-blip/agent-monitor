@@ -72,7 +72,7 @@
       "status": "offline",
       "detail": "Gagal 06:00 12 Des — WA Web logout (24x berturut-turut)",
       "last_seen": null,
-      "checked_at": "2026-12-12T00:43:54+00:00"
+      "checked_at": "2026-12-12T00:48:54+00:00"
     },
     {
       "id": "cron_dutayapping",
@@ -81,7 +81,7 @@
       "status": "online",
       "detail": "Terkirim 05:30 12 Des — 17 hari berturut-turut",
       "last_seen": "2026-12-11T22:27:54+00:00",
-      "checked_at": "2026-12-12T00:43:54+00:00"
+      "checked_at": "2026-12-12T00:48:54+00:00"
     }
   ]
 }

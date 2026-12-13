@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T23:08:19+00:00",
+  "updated_at": "2026-12-13T23:08:48+00:00",
   "credits_simular": 2618,
   "agents": [
     {
@@ -69,10 +69,10 @@
       "id": "cron_novia",
       "name": "Pesan Pagi · Novia",
       "group": "Cron Pagi",
-      "status": "offline",
-      "detail": "Jalan 06:00 14 Des — menunggu hasil; kemarin gagal WA Web logout (25x berturut-turut)",
-      "last_seen": null,
-      "checked_at": "2026-12-13T23:04:06+00:00"
+      "status": "online",
+      "detail": "Terkirim 06:00 14 Des — WA Web login lagi setelah 25x gagal",
+      "last_seen": "2026-12-13T23:04:10+00:00",
+      "checked_at": "2026-12-13T23:08:48+00:00"
     },
     {
       "id": "cron_dutayapping",
@@ -81,7 +81,7 @@
       "status": "online",
       "detail": "Terkirim 05:30 14 Des — 19 hari berturut-turut",
       "last_seen": "2026-12-13T22:30:00+00:00",
-      "checked_at": "2026-12-13T23:04:06+00:00"
+      "checked_at": "2026-12-13T23:08:48+00:00"
     }
   ]
 }

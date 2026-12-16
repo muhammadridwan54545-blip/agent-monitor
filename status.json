@@ -81,7 +81,7 @@
       "status": "online",
       "detail": "Terkirim 06:00 16 Des — 3 hari berturut-turut, WA Web sehat lagi",
       "last_seen": "2026-12-15T23:03:34+00:00",
-      "checked_at": "2026-12-16T18:39:16+00:00"
+      "checked_at": "2026-12-16T19:09:03+00:00"
     },
     {
       "id": "cron_dutayapping",
@@ -90,7 +90,7 @@
       "status": "online",
       "detail": "Terkirim 05:30 16 Des — 21 hari berturut-turut",
       "last_seen": "2026-12-15T22:27:59+00:00",
-      "checked_at": "2026-12-16T18:39:16+00:00"
+      "checked_at": "2026-12-16T19:09:03+00:00"
     }
   ]
 }

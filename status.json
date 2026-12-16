@@ -78,10 +78,10 @@
       "id": "cron_novia",
       "name": "Pesan Pagi · Novia",
       "group": "Cron Pagi",
-      "status": "online",
-      "detail": "Terkirim 06:00 16 Des — 3 hari berturut-turut, WA Web sehat lagi",
+      "status": "offline",
+      "detail": "Gagal 06:00 17 Des — WA Web logout, perlu re-link dari HP",
       "last_seen": "2026-12-15T23:03:34+00:00",
-      "checked_at": "2026-12-16T19:09:03+00:00"
+      "checked_at": "2026-12-16T23:04:43+00:00"
     },
     {
       "id": "cron_dutayapping",

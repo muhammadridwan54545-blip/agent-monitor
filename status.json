@@ -81,7 +81,7 @@
       "status": "offline",
       "detail": "Gagal 06:00 19 Des — WA Web logout, perlu re-link dari HP",
       "last_seen": "2026-12-15T23:03:34+00:00",
-      "checked_at": "2026-12-19T15:24:31.861122+00:00"
+      "checked_at": "2026-12-19T15:39:11.879300+00:00"
     },
     {
       "id": "cron_dutayapping",
@@ -90,7 +90,7 @@
       "status": "online",
       "detail": "Terkirim 05:30 19 Des — 24 hari berturut-turut",
       "last_seen": "2026-12-18T22:28:28+00:00",
-      "checked_at": "2026-12-19T15:24:31.861122+00:00"
+      "checked_at": "2026-12-19T15:39:11.879300+00:00"
     }
   ]
 }

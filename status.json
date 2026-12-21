@@ -81,16 +81,16 @@
       "status": "offline",
       "detail": "Gagal 06:00 21 Des — WA Web logout, perlu re-link dari HP",
       "last_seen": "2026-12-15T23:03:34+00:00",
-      "checked_at": "2026-12-20T23:04:02.456906+00:00"
+      "checked_at": "2026-12-21T22:33:56.824140+00:00"
     },
     {
       "id": "cron_dutayapping",
       "name": "Pesan Pagi · dutayapping",
       "group": "Cron Pagi",
       "status": "online",
-      "detail": "Terkirim 05:30 21 Des — 26 hari berturut-turut",
-      "last_seen": "2026-12-20T22:28:06+00:00",
-      "checked_at": "2026-12-20T22:28:56.258238+00:00"
+      "detail": "Terkirim 05:30 22 Des — 27 hari berturut-turut",
+      "last_seen": "2026-12-21T22:28:31+00:00",
+      "checked_at": "2026-12-21T22:33:56.824140+00:00"
     }
   ]
 }

@@ -79,9 +79,9 @@
       "name": "Pesan Pagi · Novia",
       "group": "Cron Pagi",
       "status": "offline",
-      "detail": "Gagal 06:00 24 Des — WA Web logout, perlu re-link dari HP",
+      "detail": "Gagal 06:00 25 Des — WA Web logout, perlu re-link dari HP",
       "last_seen": "2026-12-15T23:03:34+00:00",
-      "checked_at": "2026-12-24T22:29:17.403053+00:00"
+      "checked_at": "2026-12-24T23:04:34.369539+00:00"
     },
     {
       "id": "cron_dutayapping",
@@ -90,7 +90,7 @@
       "status": "online",
       "detail": "Terkirim 05:30 25 Des — 30 hari berturut-turut",
       "last_seen": "2026-12-24T22:28:20+00:00",
-      "checked_at": "2026-12-24T22:29:17.403053+00:00"
+      "checked_at": "2026-12-24T23:04:34.369539+00:00"
     }
   ]
 }
